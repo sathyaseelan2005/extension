@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Code Sanitizer",
+  "version": "1.0",
+  "description": "Mask sensitive data before sharing code with AI",
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

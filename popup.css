@@ -1,0 +1,161 @@
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  width: 400px;
+  /* Slightly wider for better layout */
+  padding: 0;
+  margin: 0;
+  background-color: #0f172a;
+  /* Slate 900 */
+  color: #f8fafc;
+  /* Slate 50 */
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px;
+  width: 100%;
+  box-sizing: border-box;
+  background: radial-gradient(circle at top right, #1e293b, #0f172a);
+}
+
+h2 {
+  text-align: center;
+  margin: 0 0 8px 0;
+  font-weight: 600;
+  font-size: 20px;
+  background: linear-gradient(90deg, #818cf8, #c084fc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: -0.5px;
+}
+
+textarea {
+  width: 100%;
+  height: 120px;
+  padding: 12px;
+  border: 1px solid #334155;
+  /* Slate 700 */
+  border-radius: 8px;
+  resize: vertical;
+  font-family: 'JetBrains Mono', 'Fira Code', 'Courier New', monospace;
+  font-size: 13px;
+  box-sizing: border-box;
+  background-color: #1e293b;
+  /* Slate 800 */
+  color: #e2e8f0;
+  /* Slate 200 */
+  transition: all 0.2s ease;
+  outline: none;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+textarea:focus {
+  border-color: #818cf8;
+  /* Indigo 400 */
+  box-shadow: 0 0 0 2px rgba(129, 140, 248, 0.2), inset 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+textarea::placeholder {
+  color: #64748b;
+  /* Slate 500 */
+}
+
+/* Scrollbar styling for textareas */
+textarea::-webkit-scrollbar {
+  width: 8px;
+}
+
+textarea::-webkit-scrollbar-track {
+  background: #1e293b;
+}
+
+textarea::-webkit-scrollbar-thumb {
+  background-color: #475569;
+  border-radius: 4px;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+}
+
+button {
+  width: 100%;
+  background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: transform 0.1s ease, box-shadow 0.2s ease;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  letter-spacing: 0.5px;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #4f46e5 0%, #4338ca 100%);
+  box-shadow: 0 10px 15px -3px rgba(99, 102, 241, 0.3), 0 4px 6px -2px rgba(99, 102, 241, 0.15);
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+.status {
+  height: 24px;
+  font-size: 13px;
+  font-weight: 500;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  color: #10b981;
+  /* Default success green */
+}
+
+/* Animations could be added here */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.container>* {
+  animation: fadeIn 0.4s ease-out forwards;
+}
+
+.container>*:nth-child(1) {
+  animation-delay: 0.05s;
+}
+
+.container>*:nth-child(2) {
+  animation-delay: 0.1s;
+}
+
+.container>*:nth-child(3) {
+  animation-delay: 0.15s;
+}
+
+.container>*:nth-child(4) {
+  animation-delay: 0.2s;
+}
+
+.container>*:nth-child(5) {
+  animation-delay: 0.25s;
+}
